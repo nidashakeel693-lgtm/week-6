@@ -1,0 +1,78 @@
+
+
+.datepicker-container {
+  width: 350px;
+  margin: 80px auto;
+  position: relative;
+
+}
+
+
+
+.top-section {
+  display: flex;
+  border: 2px solid black;
+  background: white;
+  height: 50px;
+  color: black;
+}
+
+.top-section input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  
+}
+
+
+
+
+
+.calendar {
+  position: absolute;
+  top: 60px;
+  width: 100%;
+  background: white;
+  border: 2px solid black;
+}
+
+
+
+.main-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.main-section h3 {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.main-section span {
+  font-size: 16px;
+  cursor: pointer;
+  color: black;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 2px solid #999;
+}
+.dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  color: black;
+
+}
+
+.dates div {
+  border: 1px solid #999;
+  height: 50px;
+
+}
+
